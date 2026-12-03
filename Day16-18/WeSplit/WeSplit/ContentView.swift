@@ -45,6 +45,7 @@ struct ContentView: View {
                 
                 Section("Total with tip") {
                     Text("Total with tip: \(total, specifier: "%.2f") €")
+                        .foregroundStyle(tip == 0 ? .red : .primary)
                 }
                 
                 Section("Amount per Person") {
